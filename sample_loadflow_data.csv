@@ -1,0 +1,6 @@
+Bus_ID,Voltage_Mag_pct,Load_MW
+Bus-1,100.0,12
+Bus-2,98.7,18
+Bus-3,97.5,25
+Bus-4,99.2,15
+Bus-5,96.8,20
